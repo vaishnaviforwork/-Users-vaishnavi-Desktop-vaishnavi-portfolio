@@ -4,7 +4,7 @@ Stories & Strategies
 
 Vaishnavi Desai
 
-Content strategy · Editorial · Storytelling
+Creative Content Strategy · Editorial · Research · Storytelling
 
 \+91 7621066364 \| [vaishnaviforwork@gmail.com](mailto:vaishnaviforwork@gmail.com) \| [https\://www\.linkedin.com/in/vaishnaviwrites/](https://www.linkedin.com/in/vaishnaviwrites/)
 
@@ -12,12 +12,14 @@ Content strategy · Editorial · Storytelling
 
 I've always been interested in the *why* and *how* behind things.
 
-With a background in psychology and 5+ years of researching, writing, and building content, I look for the human story between the lines. I then turn it into something people want to read, hear or talk about.
+I've worked across digital media, audio storytelling, publishing and brand content, collaborating with creative and product teams to build content that serves both audience interests and business objectives.
+
+I'm equally comfortable building a strategy, digging through research, developing a creative concept or getting hands-on with the execution.
 
 Two sides of me do the work:
 
 | THE CREATIVE in me imagines, conceptualises, and experiments. | THE CREATOR in me researches, builds, and ships. |
-| :---- | :---- |
+| :---: | :---: |
 
 I do my best work where they meet.
 
@@ -26,15 +28,18 @@ Psychology · Human behaviour · Stories · Pop culture · Internet rabbit holes
 
 The Anatomy of My Work:
 
-I THINK: content strategy, editorial strategy, format development  
-I DIG: qualitative research, psychology, consumer behaviour  
-I MAKE: podcasts, features, scripts, stories, brand content
+**I THINK:** Content strategy, brand positioning, creative direction, and format development.  
+**I RESEARCH:** Human behaviour, psychology, consumer insights, industry trends, and story discovery.  
+**I CREATE:** Editorial features, long-form content, scripts, audio stories, brand narratives, and creative concepts.  
+**I BUILD:** Content ecosystems, editorial calendars, digital presence and cross-platform storytelling strategies.
 
-### Pg 3/ WHAT I’VE DONE: SKOOB AI \- CONTENT DEVELOPMENT & PODCASTS
+### Pg 3/ WHAT I’VE DONE: [SKOOB AI](http://Skoob.AI) \- CONTENT STRATEGY & STORY PRODUCTION
 
-[Skoob.AI](http://Skoob.AI): Content Development & Podcast Production
+At Skoob.ai, I worked across content strategy, editorial development and audio storytelling for a US-focused audience.
 
-My work at Skoob spanned non-fiction show development and individual podcast scripting, covering genres from true crime and history to spirituality and psychology. From exploring new show concepts and identifying stories with audience potential to researching subjects, developing narrative structures and shaping scripts, the work involved taking ideas from initial discovery to a listening experience.
+My role went beyond developing individual stories. I was involved in shaping the platform's content direction, identifying audience-relevant topics, developing new formats, building content channels and overseeing the editorial process from research and curation to scripting and production.
+
+Working closely with product and creative teams, I helped build and scale a diverse non-fiction content ecosystem spanning history, psychology, true crime, mysteries, spirituality, business and more.
 
 Non-Fiction Shows
 
@@ -44,7 +49,7 @@ Non-Fiction Shows
 | [The Infamous Mary Bell](https://skoob.ai/skoob/shows/the-infamous-mary-bell) Criminal psychology \| Childhood \| True crime A disturbing case exploring childhood, violence, public outrage and the complexities of culpability. | [The Donner Pass Tragedy](https://skoob.ai/skoob/shows/the-donner-pass-tragedy) Survival story \| Pioneer history \| Extreme conditions A group of pioneers becomes stranded in the Sierra Nevada mountains during a brutal winter, facing starvation, desperation and unimaginable choices in their struggle to survive. | [Disappearance of Flight MH370](https://skoob.ai/skoob/shows/disappearance-of-flight-mh370) Modern history \| Aviation mystery \| Global events The disappearance of a passenger aircraft, an unprecedented search and the unanswered questions behind one of aviation's greatest mysteries. |
 | [Princess Diana’s Death](https://skoob.ai/skoob/shows/princess-dianas-death) Royal history \| Conspiracy theories \| Global events The events surrounding Diana's death, the investigations that followed and the theories that continue to surround it. | [WWII: The Global Shift](https://skoob.ai/skoob/shows/wwii-the-global-shift) World War II \| Geopolitics \| Global history How the Second World War reshaped global power, redrew political boundaries and transformed the modern world. | [The Missing 411 Cases](https://skoob.ai/skoob/shows/the-missing-411-cases) Disappearances \| Unexplained cases \| Pattern investigation A collection of unusual disappearances in remote locations, examining the recurring patterns and theories surrounding them. |
 
-Non-Fiction Podcasts
+Non-Fiction Stories
 
 | HISTORY | SPIRITUALITY | PSYCHOLOGY | TECH & BUSINESS |
 | :---- | :---- | :---- | :---- |
@@ -52,7 +57,7 @@ Non-Fiction Podcasts
 | [Assassination of Malcolm X](https://skoob.ai/skoob/exclusive/assassination-of-malcolm-x) Political assassination \| Civil rights history \| Investigation The life, ideological transformation and assassination of Malcolm X, including the questions and controversies surrounding his killing. | [Quantum Spirituality](https://skoob.ai/skoob/exclusive/quantum-spirituality) Quantum concepts \| Consciousness \| Modern spirituality Examining the ideas connecting quantum theory and spirituality, while exploring where scientific understanding ends, and interpretation begins. | [Psychology of Stalkers](https://skoob.ai/skoob/oldskoob/psychology-of-stalkers) Obsessive behaviour \| Criminal psychology \| Human behaviour Examining the psychology behind stalking, from fixation and obsession to the behavioural patterns that can escalate into threats. | [Tech Oligarchs & US Politics](https://skoob.ai/skoob/exclusive/tech-oligarchs-and-us-politics) Big Tech \| Political influence \| Power & money Exploring how powerful technology leaders shape political conversations, policy and the relationship between business and government. |
 | [Hitler's Final Days](https://skoob.ai/skoob/exclusive/hitlers-final-days) Nazi Germany \| WWII \| Historical investigation Inside Hitler's final days in the Berlin bunker as Nazi Germany collapsed and the war in Europe came to an end. | [Spiritual Dimensions](https://skoob.ai/skoob/oldskoob/spiritual-dimension) Spiritual philosophy \| Consciousness \| Existence An exploration of spiritual dimensions and the different ways traditions and philosophies interpret realities beyond the physical world. | [Psychology of Rejection](https://skoob.ai/skoob/exclusive/psychology-of-rejection) Emotional behaviour \| Social psychology \| Human relationships Why rejection affects us so deeply, how the mind processes social exclusion and how it shapes our behaviour. | [Wearable Tech & Health](https://skoob.ai/skoob/exclusive/wearable-tech-and-health) Emerging technology \| Health innovation \| Consumer trends How wearable devices are changing personal health tracking, from everyday fitness monitoring to the future of preventive healthcare. |
 
-### Pg 4/ WHAT I’VE DONE: NON-FICTION SHOWS SCRIPT
+### Pg 4/ WHAT I’VE DONE: NON-FICTION AUDIO SHOWS SCRIPT
 
 Elvis Presley’s Death  
 [Listen here](https://skoob.ai/skoob/shows/elvis-presleys-death)
@@ -118,88 +123,162 @@ Script Development
 \- The transitions: Connecting Anni's personal story and the events of the honeymoon to the changing investigation, witness accounts, extradition proceedings and courtroom developments.  
 \- The editorial direction: Distinguishing the prosecution's allegations from witness testimony and established courtroom evidence, while examining the inconsistencies, competing explanations and reasonable doubt that shaped the outcome of the case.
 
-### Pg 6/ WHAT I’VE DONE: FEATURES & BRAND WORK
+### Pg 6/ WHAT I’VE DONE: RESEARCH & EDITORIAL
+
+Curiosity is usually where my writing begins.  
+Over the years, I've worked on research-led features, long-form articles, newsletters and editorial content across subjects ranging from psychology and human behaviour to culture, lifestyle and business.  
+I enjoy going beyond surface-level information, finding interesting angles, connecting ideas and turning research into stories that are informative, engaging and worth spending time with.
+
+**01\. Features & Editorial Writing**
+
+Published feature pieces exploring people, culture, psychology and human experiences.
+
+[MyndStories](https://myndstories.com/) \- [Explore published articles](https://myndstories.com/author/vaishnavi-desai)  
+[Factory Settings](https://www.factorysettingsmag.com/) \- Feature Writing & Research (Ongoing; samples available upon request)
+
+**02\. Newsletters**
+
+Research, editorial planning and audience-focused writing designed to make information accessible and engaging.
+
+[View newsletter samples](https://docs.google.com/document/d/1Ya44UCZ0hjBGwBJlUWxx0_gwWFQXcyCnkK4iME3pHso/edit?usp=sharing)
+
+**03\. Blogs & Long-form Content**
+
+Research-led articles across different subjects and industries, balancing useful information with an accessible writing style.
+
+[View writing samples](https://docs.google.com/document/d/1pqMwARWBJRYKbF6RKCr253gyD5dqoCnUgCI8E1N7R8U/edit?usp=sharing)
+
+### Pg 7/ BRAND & 360° CONTENT STRATEGY
 
 Writing, strategy and storytelling across platforms, formats and audiences.
 
-**Editorial & Long-form**
+I've worked across brand positioning, messaging, website content and cross-platform content planning, bringing together different touchpoints to create a more cohesive brand presence.
 
-MyndStories  
-Feature pieces exploring people, culture, psychology and human behaviour.  
-[View samples](https://myndstories.com/author/vaishnavi-desai)
+My approach combines audience understanding, creative direction, and editorial thinking to build content strategies that go beyond individual posts or campaigns.
 
-Newsletters  
-Editorial writing and audience-focused storytelling.  
-[View samples](https://docs.google.com/document/d/1Ya44UCZ0hjBGwBJlUWxx0_gwWFQXcyCnkK4iME3pHso/edit?tab=t.0)
+**Skoob.ai: Building a Content Ecosystem**
 
-Blogs  
-Research-led articles across topics and industries.  
-[View samples](https://docs.google.com/document/d/1pqMwARWBJRYKbF6RKCr253gyD5dqoCnUgCI8E1N7R8U/edit?tab=t.0)
+Beyond audio content development, my work at Skoob extended into shaping the platform's broader content and communication strategy.
 
-Website Strategy & Content
+My involvement included:
 
-| Skoob AI \- Website Strategy & Content Website content shaping the platform's messaging, content categories and value proposition for its audio storytelling experience. [Visit website](https://skoob.ai/) | SetMyCareer \- Website Content Website copy communicating services, value propositions and user journeys. [Visit website](https://setmycareer.com/) | Supergigs \- Website Content  Website content shaping the messaging and value proposition of a freelance platform. [View website copy](https://www.figma.com/design/y6va5osrtBBXn9dr8ImBf9/Supergigs-Latest?node-id=0-1&p=f) |
-| :---- | :---- | :---- |
+* Developing two-month content calendars aligned with platform priorities and audience interests.  
+* Planning social media presence and content direction.  
+* Exploring community outreach initiatives to expand audience engagement.  
+* Working on content pillars, formats and communication approaches.  
+* Contributing to website messaging and the articulation of the platform's content proposition.  
+* Collaborating with product and creative teams to align content with the larger platform experience.
 
-### Pg 7/ CONCEPT LAB: ORIGINAL CONCEPT
+**Other Brand Projects**
+
+SetMyCareer: Website Strategy & Content
+
+Website copy communicating services, value propositions and user journeys.
+
+[Visit website](https://setmycareer.com/)
+
+Supergigs: Website Strategy & Content
+
+Website messaging and value proposition for a freelance platform.
+
+[View website copy](https://www.figma.com/design/y6va5osrtBBXn9dr8ImBf9/Supergigs-Latest?node-id=0-1&p=f)
+
+### Pg 8/ CONCEPT LAB: ORIGINAL CONCEPT
 
 Not every idea starts with a brief.
 
-Some start with a question.  
-Some start with a story.  
-Some start with an image that won't leave my head.
+Some begin with a question, an observation or a random thought that refuses to leave.
 
-This is where I take them for a walk.
+This is where I experiment with original concepts, narrative possibilities, characters and worlds \- exploring ideas that could become something bigger.
 
-**Psy-Fi Drama Original Concept: The Fifth Minute**
+**Project 1: THE FIFTH MINUTE**
+
+Original Concept \| Psychological Sci-Fi Drama
 
 *What if the person you keep meeting in your dreams exists somewhere in the real world?*
 
-The Fifth Minute is an original psychological sci-fi concept about lucid dreaming, consciousness, and two people who begin to experience their dream lives in very different ways. What starts as a strange personal discovery gradually becomes a story about escapism, identity, and the lives we choose to inhabit.
+The Fifth Minute is an original psychological sci-fi concept exploring lucid dreaming, consciousness and the blurred boundaries between dreams and reality.
+
+What begins as a strange personal discovery gradually unfolds into a story about shared dream experiences, identity, escapism and the lives we choose to inhabit.
 
 My creative process  
 The project began with a simple question about lucid dreaming and the strange relationship between sleep, awareness, and time. I developed it into a larger narrative exploring the possibility of shared dream experiences and the consequences of treating dreams as an alternative to reality.
 
 The development process involves building the story's central premise, establishing its internal rules, developing contrasting character arcs, and exploring different directions for its final act.
 
-What I'm exploring  
-\- Original premise and world-building  
-\- Character psychology and emotional conflict  
-\- Narrative structure, reveals, and pacing  
-\- Alternative endings and thematic development
+Concept Development
 
-### Pg 8/ CONCEPT LAB: FICTION MICRO-DRAMA INDEPENDENT CONCEPT FOR NYKAA
+* Original premise and world-building  
+* Character psychology and contrasting character arcs  
+* Narrative structure, reveals and pacing  
+* Internal rules and possibilities of shared dreaming  
+* Thematic exploration and alternative endings
 
-**Fiction Micro Drama Independent Concept for [Nykaa](https://www.nykaa.com/): The Vanity and Everything Else**
+### Pg 9/ CONCEPT LAB: FICTION MICRO-DRAMA INDEPENDENT CONCEPT
+
+**Independent Brand Entertainment Concept \| Nykaa**
 
 *Turns out, getting ready is the easy part.*
 
-The Vanity and Everything Else is an original contemporary Indian female-led dramedy about three women sharing an apartment, each navigating a different stage of life. One is preparing for her first big career break, another is trying to put a breakup behind her, and the third is secretly planning a future that doesn't include the other two.
+An original contemporary Indian female-led dramedy about three women sharing an apartment, each navigating a different stage of life.
 
-Their bathroom mirror becomes an unlikely meeting point: where makeup is applied, outfits are debated, pep talks are exchanged, and occasionally, the truth slips out. Between rushed mornings, late-night conversations and the small rituals of getting ready, the three women begin to discover that growing up doesn't always mean having everything figured out.
+Their shared bathroom mirror becomes an unlikely meeting point — where makeup is applied, outfits are debated, pep talks are exchanged and occasionally, the truth slips out.
+
+Through rushed mornings, late-night conversations and everyday rituals, their friendships evolve alongside their individual journeys.
 
 My creative process  
 The project began with the idea of using an everyday space, i.e. a shared bathroom mirror, as the setting for conversations women don't always have elsewhere. The development process involves building three distinct characters with their own relationships with beauty, confidence and identity, and using their getting-ready routines as a natural entry point into their stories. Each episode focuses on a relatable moment or conflict, allowing the characters' friendships to evolve through humour, vulnerability and honest conversations.
 
 Nykaa’s brand integration here is designed to feel organic. Beauty and skincare products become part of the characters' everyday routines and personal rituals, rather than interruptions to the story.
 
-What I'm exploring  
-\- Character development and female friendship dynamics  
-\- Contemporary Indian urban settings and everyday experiences  
-\- Beauty, self-image and personal identity  
-\- Episodic storytelling and character-led narratives  
-\- Natural dialogue, humour and emotional honesty  
-\- Organic brand integration through everyday routines
+Creative Development
+
+* Character development and female friendship dynamics  
+* Contemporary Indian settings and relatable experiences  
+* Beauty, self-image and personal identity  
+* Episodic storytelling and character-led narratives  
+* Natural dialogue, humour and emotional honesty  
+* Organic brand integration through everyday routines
 
 [View the first two episodes here](https://docs.google.com/document/d/1COfke8DrteIxwos9tHpOyox2UGblB5uSQWhXSTejqGs/edit?usp=sharing)
 
-### Pg 9/ BY THE NUMBERS
+### Pg 10/ IMPACT & CREATIVE TOOLKIT
 
-| 40+ Podcast Channels Created | 300+  Audio Shows Reviewed & Edited | 5,000+  AI-Curated Podcasts Reviewed |
+**The Work, By the Numbers**
+
+| 40+ Audio Story Channels Created | 300+  Audio Shows Reviewed & Edited | 5,000+  AI-Curated Audio Stories & Podcast Reviewed |
 | :---- | :---- | :---- |
 | 50+ Newsletters Written & Deployed | 70+ Blogs and Guest Blogs Written | 10+ Feature Articles Published |
 
-### Pg 10/ LET’S CONNECT
+**Tools I have experience with**
+
+Research & AI
+
+ChatGPT  
+Claude  
+Perplexity  
+Google  
+Reddit  
+Dovetail  
+Miro  
+Notion
+
+Writing & Documentation
+
+G-Suite  
+Notion  
+ElevenLabs  
+Descript  
+WriterDuet  
+Celtx  
+Higgsfield
+
+Content Planning & Project Management  
+Notion  
+Asana  
+Slack
+
+### Pg 11/ LET’S CONNECT
 
 *Let’s make something worth consuming*
 

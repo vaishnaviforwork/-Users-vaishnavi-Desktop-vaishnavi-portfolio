@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import type { ReactNode } from 'react'
 import styles from './portfolio.module.css'
-import { about, concepts, contact, metrics, projects, skoob, writing } from '@/content'
+import { about, brandStrategy, concepts, contact, editorialIntro, metrics, projects, skoob, writing } from '@/content'
 
 // Serve fresh homepage markup on every request so mobile webviews don't revive
 // an older, statically cached hero after a deployment.
@@ -93,6 +93,7 @@ function SkoobShelf({ title, groups, columns }: { title: string; groups: SkoobGr
 export default function RedesignPreview() {
   const [beforeWhy, afterWhy] = about.opener.split('why')
   const [betweenWhyAndHow, afterHow] = afterWhy.split('how')
+  const editorialItems = writing.filter((item) => item.category === 'Editorial & Long-form')
 
   return (
     <div className={styles.site}>
@@ -106,7 +107,7 @@ export default function RedesignPreview() {
 
       <main id="top" className={styles.main}>
         <section className={styles.hero}>
-          <div className={styles.heroTop}><Label>Content strategy · Editorial · Storytelling</Label></div>
+          <div className={styles.heroTop}><Label>Creative Content Strategy · Editorial · Research · Storytelling</Label></div>
           <div className={styles.heroBody}>
             <div className={styles.heroText}>
               <h1>Stories <i>&</i><br />Strategies<span>.</span></h1>
@@ -128,14 +129,6 @@ export default function RedesignPreview() {
             <h2>{beforeWhy}<i>why</i>{betweenWhyAndHow}<i>how</i>{afterHow}</h2>
             <p>{about.intro}</p>
           </div>
-          <div className={styles.twoSides}>
-            <Label>Two sides of me do the work</Label>
-            <div className={styles.sidePair}>
-              <div className={styles.side}><h3>The Creative</h3><p>in me {about.creative}</p></div>
-              <div className={styles.side}><h3>The Creator</h3><p>in me {about.creator}</p></div>
-              <div className={styles.meet}><span aria-hidden="true">↓</span><i>I do my best work here.</i></div>
-            </div>
-          </div>
           <div className={styles.aboutFoot}>
             <div><Label>Forever curious about</Label><div className={styles.tags}>{about.interests.map((interest) => <span key={interest}>{interest}</span>)}</div></div>
             <div className={styles.anatomy}><Label>The anatomy of my work</Label>{about.anatomy.map(([label, detail]) => <p key={label}><b>{label}</b><span>{detail}</span></p>)}</div>
@@ -154,31 +147,49 @@ export default function RedesignPreview() {
           <div className={styles.subsection}><Label>Non-fiction show scripts</Label><div className={styles.podcastList}>{projects.map((project) => <PodcastProject project={project} key={project.id} />)}</div></div>
           <div className={styles.writingGroup}>
             <div className={styles.subsectionTitle}><Label>Editorial & long-form</Label><h3>Editorial &<br /><i>Long-form</i></h3></div>
-            <div className={styles.writingRows}>{writing.slice(0, 4).map((item, i) => <a className={styles.writingRow} href={item.href} target="_blank" rel="noreferrer" key={item.title}>
-              <span className={styles.rowNumber}>0{i + 1}</span><Artwork src={item.image} alt={item.imageAlt} className={styles.writingImage} /><span className={styles.writingText}><strong>{item.title}</strong><small>{item.description}</small></span><span className={styles.outbound}>{item.action} ↗</span>
-            </a>)}</div>
+          <div><div className={styles.editorialIntro}>{editorialIntro.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div><div className={styles.writingRows}>{editorialItems.map((item, i) => <a className={`${styles.writingRow} ${item.image ? '' : styles.writingRowPlain}`} href={item.href} target="_blank" rel="noreferrer" key={item.title}>
+              <span className={styles.rowNumber}>0{i + 1}</span>{item.image && <Artwork src={item.image} alt={item.imageAlt ?? ''} className={styles.writingImage} />}<span className={styles.writingText}><strong>{item.title}</strong><small>{item.description}</small></span><span className={styles.outbound}>{item.action} ↗</span>
+            </a>)}</div></div>
           </div>
-          <div className={styles.brandGroup}><Label>Website Strategy & Content</Label><div className={styles.brandRows}>{writing.slice(4).map((item, i) => <a href={item.href} target="_blank" rel="noreferrer" key={item.title} className={styles.brandRow}>
-            {item.image ? <Artwork src={item.image} alt={item.imageAlt} className={styles.brandImage} /> : <div className={`${styles.brandImage} ${styles.brandPlaceholder}`} aria-hidden="true"><span>Strategy<br />& content</span></div>}<div><span className={styles.rowNumber}>0{i + 5} / WEBSITE CONTENT</span><h3>{item.title}</h3><p>{item.description}</p><span className={styles.outbound}>{item.action} ↗</span></div>
-          </a>)}</div></div>
+          <section className={styles.brandGroup} aria-labelledby="brand-strategy-title">
+            <header className={styles.brandHeading}><h2 id="brand-strategy-title">Brand & 360°<br /><i>Content Strategy.</i></h2></header>
+            <div className={styles.brandIntro}>
+              <p className={styles.brandStatement}>{brandStrategy.intro[0]}</p>
+              <div>{brandStrategy.intro.slice(1).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
+            </div>
+            <section className={styles.brandSubgroup} aria-labelledby="skoob-ecosystem-title">
+              <h3 id="skoob-ecosystem-title">{brandStrategy.skoobTitle}</h3>
+              <p>{brandStrategy.skoobIntro}</p>
+              <h4>My involvement included:</h4>
+              <ul className={styles.development}>{brandStrategy.involvement.map((item) => <li key={item}>{item}</li>)}</ul>
+            </section>
+            <section className={styles.otherBrand} aria-labelledby="other-brand-title">
+              <div className={styles.otherBrandHeading}><h3 id="other-brand-title">Other Brand Projects</h3></div>
+              <div className={styles.brandRows}>{writing.filter((item) => item.category === 'Website Content').map((item) => <a href={item.href} target="_blank" rel="noreferrer" key={item.title} className={styles.brandRow}>
+                {item.image ? <Artwork src={item.image} alt={item.imageAlt} className={styles.brandImage} /> : <div className={`${styles.brandImage} ${styles.brandPlaceholder}`} aria-hidden="true"><span>Strategy<br />& content</span></div>}<h4>{item.title}</h4><p>{item.description}</p><span className={styles.outbound}>{item.action} ↗</span>
+              </a>)}</div>
+            </section>
+          </section>
         </section>
 
         <section className={styles.lab} id="lab">
           <SectionHeading number="03" title="Concept lab" id="lab-heading" />
           <div className={styles.labLead}><h2>Concept<br /><i>Lab.</i></h2></div>
+          <div className={styles.labIntro}><p>Not every idea starts with a brief.</p><p>Some begin with a question, an observation or a random thought that refuses to leave.</p><p>This is where I experiment with original concepts, narrative possibilities, characters and worlds - exploring ideas that could become something bigger.</p></div>
           <div className={styles.conceptList}>{[concepts.fifth, concepts.vanity].map((concept, i) => <article className={styles.concept} key={concept.title}>
-            <div className={styles.conceptNumber}>0{i + 1}</div><div className={styles.conceptBody}><Label>{concept.label}</Label><h3>{concept.title}</h3><p className={styles.hook}>{concept.hook}</p><p>{concept.description}</p><details className={styles.disclosure}><summary>Process & explorations <span>+</span></summary>{concept.process.split('\n\n').map((paragraph) => <p key={paragraph}>{paragraph}</p>)}<ul className={styles.development}>{concept.exploring.map((item) => <li key={item}>{item}</li>)}</ul></details>{'href' in concept && typeof concept.href === 'string' && <a href={concept.href} target="_blank" rel="noreferrer" className={styles.textLink}>View the first two episodes ↗</a>}</div><Artwork src={concept.image} alt={`${concept.title} concept artwork`} className={styles.conceptImage} />
+            <div className={styles.conceptNumber}>0{i + 1}</div><div className={styles.conceptBody}><Label>{concept.label}</Label><h3>{concept.title}</h3><p className={styles.hook}>{concept.hook}</p><p>{concept.description}</p><details className={styles.disclosure}><summary>My creative process <span>+</span></summary>{concept.process.split('\n\n').map((paragraph) => <p key={paragraph}>{paragraph}</p>)}<h4 className={styles.conceptProcessTitle}>{concept.processTitle}</h4><ul className={styles.development}>{concept.exploring.map((item) => <li key={item}>{item}</li>)}</ul></details>{'href' in concept && typeof concept.href === 'string' && <a href={concept.href} target="_blank" rel="noreferrer" className={styles.textLink}>View the first two episodes ↗</a>}</div><Artwork src={concept.image} alt={`${concept.title} concept artwork`} className={styles.conceptImage} />
           </article>)}</div>
         </section>
 
         <section className={styles.numbers}>
           <SectionHeading number="04" title="By the numbers" id="numbers-heading" />
           <div className={styles.metricGrid}>{metrics.map(([number, label]) => <div className={styles.metric} key={label}><strong>{number}</strong><span>{label}</span></div>)}</div>
+          <div className={styles.toolkit}><Label>Tools I have experience with</Label><div><p><b>Research & AI</b>ChatGPT · Claude · Perplexity · Google · Reddit · Dovetail · Miro · Notion</p><p><b>Writing & Documentation</b>G-Suite · Notion · ElevenLabs · Descript · WriterDuet · Celtx · Higgsfield</p><p><b>Content Planning & Project Management</b>Notion · Asana · Slack</p></div></div>
         </section>
 
         <section className={styles.contact} id="contact">
           <SectionHeading number="05" title="Contact" id="contact-heading" />
-          <div className={styles.contactBody}><h2>Let’s<br /><i>connect.</i></h2><div><a href={`mailto:${contact.email}`}>{contact.email} ↗</a><a href={`tel:${contact.phone.replaceAll(' ', '')}`}>{contact.phone}</a><a href={contact.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div>
+          <div className={styles.contactBody}><h2>Let’s<br /><i>make something worth consuming.</i></h2><div><p>You’ve seen how I think, what I’ve built and what I want to make next. If there’s an interesting problem to solve, I’m interested.</p><a href={`mailto:${contact.email}`}>{contact.email} ↗</a><a href={`tel:${contact.phone.replaceAll(' ', '')}`}>{contact.phone}</a><a href={contact.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div>
           <div className={styles.footer}><span>Vaishnavi Desai · Stories & Strategies</span><a href="#top">Back to top ↑</a></div>
         </section>
       </main>

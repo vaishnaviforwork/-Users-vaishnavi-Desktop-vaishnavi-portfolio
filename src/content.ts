@@ -1,15 +1,13 @@
 export const about = {
   opener: "I've always been interested in the why and how behind things.",
-  intro: 'With a background in psychology and 5+ years of researching, writing, and building content, I look for the human story between the lines. I then turn it into something people want to read, hear or talk about.',
-  creative: 'imagines, conceptualises, and experiments.',
-  creator: 'researches, builds, and ships.',
+  intro: "I've worked across digital media, audio storytelling, publishing and brand content, collaborating with creative and product teams to build content that serves both audience interests and business objectives. I'm equally comfortable building a strategy, digging through research, developing a creative concept or getting hands-on with the execution.",
   interests: ['Psychology', 'Human behaviour', 'Stories', 'Pop culture', 'Internet rabbit holes', 'True crime', 'Health & Fitness', 'Mystery', 'Documentaries', 'Spirituality', 'Asking better questions'],
-  anatomy: [['I THINK', 'content strategy, editorial strategy, format development'], ['I DIG', 'qualitative research, psychology, consumer behaviour'], ['I MAKE', 'podcasts, features, scripts, stories, brand content']],
+  anatomy: [['I THINK', 'Content strategy, brand positioning, creative direction, and format development.'], ['I RESEARCH', 'Human behaviour, psychology, consumer insights, industry trends, and story discovery.'], ['I CREATE', 'Editorial features, long-form content, scripts, audio stories, brand narratives, and creative concepts.'], ['I BUILD', 'Content ecosystems, editorial calendars, digital presence and cross-platform storytelling strategies.']],
 }
 
 export const skoob = {
-  title: 'Skoob.AI: Content Development & Podcast Production',
-  description: 'My work at Skoob spanned non-fiction show development and individual podcast scripting, covering genres from true crime and history to spirituality and psychology. From exploring new show concepts and identifying stories with audience potential to researching subjects, developing narrative structures and shaping scripts, the work involved taking ideas from initial discovery to a listening experience.',
+  title: 'Skoob.ai: Content Strategy & Story Production',
+  description: "At Skoob.ai, I worked across content strategy, editorial development and audio storytelling for a US-focused audience. My role went beyond developing individual stories. I was involved in shaping the platform's content direction, identifying audience-relevant topics, developing new formats, building content channels and overseeing the editorial process from research and curation to scripting and production. Working closely with product and creative teams, I helped build and scale a diverse non-fiction content ecosystem spanning history, psychology, true crime, mysteries, spirituality, business and more.",
   shows: [
     {
       genre: 'True Crime',
@@ -81,7 +79,7 @@ export const skoob = {
 
 export const projects = [
   {
-    id: 'elvis', number: '01', title: 'Elvis Presley’s Death', type: 'Non-fiction show script', href: 'https://skoob.ai/skoob/shows/elvis-presleys-death', linkLabel: 'Listen here', image: '/images/elvis-project.jpg', imageAlt: 'Elvis Presley’s Death and Mystery podcast artwork',
+    id: 'elvis', number: '01', title: 'Elvis Presley’s Death', type: 'Non-fiction show script', href: 'https://skoob.ai/skoob/shows/elvis-presleys-death', linkLabel: 'Listen here', image: '/images/elvis-project.jpg', imageAlt: 'Elvis Presley’s Death and Mystery audio story artwork',
     episodes: [
       ["King's Last Rock and Roll", 'The rise, the decline, the final hours.', 'The episode establishes Elvis as a cultural phenomenon before tracing his deteriorating health and reconstructing the final night and morning at Graceland. It builds toward the discovery of his body.'],
       ['Pills, Prescriptions, and Paranoia', 'The medical controversy behind the decline.', "This episode moves from Elvis's personal dependence on prescription medication to the wider medical culture, the role of his doctors, and questions about responsibility and accountability."],
@@ -92,8 +90,8 @@ export const projects = [
     development: ["The opening hook: Establishing Elvis's final days through the cancelled concert in Portland, his declining health and the unanswered questions surrounding his death.", 'The narrative sequence: Tracing his journey from his childhood in Tupelo and rise to fame to the pressures of stardom, personal struggles and final hours at Graceland.', "The episode architecture: Building the four-part story around Elvis's rise and decline, prescription medication and medical controversy, his personal life and isolation, and the conspiracy theories surrounding his death.", "The titles: Using references to Elvis's music, public image and enduring legacy to give each episode its own identity while reflecting its central theme.", 'The transitions: Moving from the making of a cultural icon to the pressures behind his fame, the deterioration of his health and the circumstances surrounding his death.', "The editorial direction: Balancing Elvis's public legacy with his personal struggles, distinguishing the official account of his death from speculation, and building towards the questions that continue to surround his story."],
   },
   {
-    id: 'anni', number: '02', title: 'Honeymoon Murder of Anni Dewani', type: 'Non-fiction show script', href: 'https://skoob.ai/skoob/shows/honeymoon-murder-of-anni-dewani', linkLabel: 'Listen here', image: '/images/anni-project.jpg', imageAlt: 'Honeymoon Murder of Anni Dewani podcast artwork',
-    developmentIntro: '',
+    id: 'anni', number: '02', title: 'Honeymoon Murder of Anni Dewani', type: 'Non-fiction show script', href: 'https://skoob.ai/skoob/shows/honeymoon-murder-of-anni-dewani', linkLabel: 'Listen here', image: '/images/anni-project.jpg', imageAlt: 'Honeymoon Murder of Anni Dewani audio story artwork',
+    developmentIntro: 'The script I create is more than a collection of facts. Once I select a topic, I write the script and then reshape the material into a more deliberate listening experience.',
     episodes: [
       ['The Bride in the Back Seat', 'The honeymoon, the ambush and the woman at the centre of the case.', "The opening episode introduces Anni's life, her relationship with Shrien and the events leading up to their honeymoon in South Africa. It reconstructs the night of the hijacking and the discovery of Anni's body, establishing the central mystery."],
       ['The Perfect Crime', 'An investigation that changes everything.', "As detectives investigate the apparent carjacking, the evidence begins to challenge the initial account. The taxi driver's confession introduces allegations of a murder-for-hire plot, shifting suspicion towards Anni's husband and triggering an international investigation."],
@@ -105,30 +103,54 @@ export const projects = [
 ]
 
 export const writing = [
-  { title: 'Feature Articles', category: 'Editorial & Long-form', description: 'Feature pieces exploring people, culture, psychology and human behaviour.', href: 'https://myndstories.com/author/vaishnavi-desai', action: 'View samples', image: '/images/myndstories-feature.jpg', imageAlt: 'Sunrise Reflections feature piece artwork' },
-  { title: 'Story Pitches', category: 'Editorial & Long-form', description: 'Story ideas and editorial angles across culture, psychology, and everyday life.', href: 'https://docs.google.com/spreadsheets/d/17jzL7p1dlFX1nekfWwoeJpWdO83FL-iZFSVKNM1t09o/edit?usp=sharing', action: 'View pitches', image: '/images/story-pitches.jpg', imageAlt: 'Warm-toned collage of a hand sketching story ideas in a notebook' },
-  { title: 'Newsletters', category: 'Editorial & Long-form', description: 'Editorial writing and audience-focused storytelling.', href: 'https://docs.google.com/document/d/1Ya44UCZ0hjBGwBJlUWxx0_gwWFQXcyCnkK4iME3pHso/edit?tab=t.0', action: 'View samples', image: '/images/newsletter.jpg', imageAlt: 'Golden Hour mental wellness newsletter artwork' },
-  { title: 'Blogs', category: 'Editorial & Long-form', description: 'Research-led articles across topics and industries.', href: 'https://docs.google.com/document/d/1pqMwARWBJRYKbF6RKCr253gyD5dqoCnUgCI8E1N7R8U/edit?tab=t.0', action: 'View samples', image: '/images/blogs.jpg', imageAlt: 'Warm Blog Storytelling Desk artwork' },
-  { title: 'Skoob AI — Website Strategy & Content', category: 'Website Content', description: "Website content shaping the platform's messaging, content categories and value proposition for its audio storytelling experience.", href: 'https://skoob.ai/', action: 'Visit website', image: '/images/skoob-homepage-artwork.png', imageAlt: "Robert Johnson's Death artwork featured on the Skoob homepage" },
-  { title: 'SetMyCareer — Website Content', category: 'Website Content', description: 'Website copy communicating services, value propositions and user journeys.', href: 'https://setmycareer.com/', action: 'Visit website', image: '/images/setmycareer.jpg', imageAlt: 'SetMyCareer website screenshot' },
-  { title: 'Supergigs — Website Content', category: 'Website Content', description: 'Website content shaping the messaging and value proposition of a freelance platform.', href: 'https://www.figma.com/design/y6va5osrtBBXn9dr8ImBf9/Supergigs-Latest?node-id=0-1&p=f', action: 'View website copy', image: '/images/supergigs.jpg', imageAlt: 'Supergigs website screenshot' },
+  { title: 'Features & Editorial Writing', category: 'Editorial & Long-form', description: 'Published feature pieces exploring people, culture, psychology and human experiences.', href: 'https://myndstories.com/author/vaishnavi-desai', action: 'Explore published articles', image: '/images/myndstories-feature.jpg', imageAlt: 'MyndStories feature writing' },
+  { title: 'Factory Settings', category: 'Editorial & Long-form', description: 'Feature Writing & Research (Ongoing; samples available upon request)', href: 'https://www.factorysettingsmag.com/', action: 'Visit website' },
+  { title: 'Newsletters', category: 'Editorial & Long-form', description: 'Research, editorial planning and audience-focused writing designed to make information accessible and engaging.', href: 'https://docs.google.com/document/d/1Ya44UCZ0hjBGwBJlUWxx0_gwWFQXcyCnkK4iME3pHso/edit?usp=sharing', action: 'View newsletter samples', image: '/images/newsletter.jpg', imageAlt: 'Newsletter sample artwork' },
+  { title: 'Blogs & Long-form Content', category: 'Editorial & Long-form', description: 'Research-led articles across different subjects and industries, balancing useful information with an accessible writing style.', href: 'https://docs.google.com/document/d/1pqMwARWBJRYKbF6RKCr253gyD5dqoCnUgCI8E1N7R8U/edit?usp=sharing', action: 'View writing samples', image: '/images/blogs.jpg', imageAlt: 'Blog and long-form writing sample artwork' },
+  { title: 'SetMyCareer: Website Strategy & Content', category: 'Website Content', description: 'Website copy communicating services, value propositions and user journeys.', href: 'https://setmycareer.com/', action: 'Visit website', image: '/images/setmycareer.jpg', imageAlt: 'SetMyCareer website screenshot' },
+  { title: 'Supergigs: Website Strategy & Content', category: 'Website Content', description: 'Website messaging and value proposition for a freelance platform.', href: 'https://www.figma.com/design/y6va5osrtBBXn9dr8ImBf9/Supergigs-Latest?node-id=0-1&p=f', action: 'View website copy', image: '/images/supergigs.jpg', imageAlt: 'Supergigs website screenshot' },
 ]
+
+export const editorialIntro = [
+  'Curiosity is usually where my writing begins.',
+  "Over the years, I've worked on research-led features, long-form articles, newsletters and editorial content across subjects ranging from psychology and human behaviour to culture, lifestyle and business.",
+  'I enjoy going beyond surface-level information, finding interesting angles, connecting ideas and turning research into stories that are informative, engaging and worth spending time with.',
+]
+
+export const brandStrategy = {
+  title: 'Brand & 360° Content Strategy',
+  intro: [
+    'Writing, strategy and storytelling across platforms, formats and audiences.',
+    "I've worked across brand positioning, messaging, website content and cross-platform content planning, bringing together different touchpoints to create a more cohesive brand presence.",
+    'My approach combines audience understanding, creative direction, and editorial thinking to build content strategies that go beyond individual posts or campaigns.',
+  ],
+  skoobTitle: 'Skoob.ai: Building a Content Ecosystem',
+  skoobIntro: "Beyond audio content development, my work at Skoob extended into shaping the platform's broader content and communication strategy.",
+  involvement: [
+    'Developing two-month content calendars aligned with platform priorities and audience interests.',
+    'Planning social media presence and content direction.',
+    'Exploring community outreach initiatives to expand audience engagement.',
+    'Working on content pillars, formats and communication approaches.',
+    "Contributing to website messaging and the articulation of the platform's content proposition.",
+    'Collaborating with product and creative teams to align content with the larger platform experience.',
+  ],
+}
 
 export const concepts = {
   fifth: {
-    title: 'The Fifth Minute', label: 'Psy-Fi Drama Original Concept', image: '/images/the-fifth-minute.jpg', hook: 'What if the person you keep meeting in your dreams exists somewhere in the real world?',
-    description: 'The Fifth Minute is an original psychological sci-fi concept about lucid dreaming, consciousness, and two people who begin to experience their dream lives in very different ways. What starts as a strange personal discovery gradually becomes a story about escapism, identity, and the lives we choose to inhabit.',
-    process: "The project began with a simple question about lucid dreaming and the strange relationship between sleep, awareness, and time. I developed it into a larger narrative exploring the possibility of shared dream experiences and the consequences of treating dreams as an alternative to reality.\n\nThe development process involves building the story's central premise, establishing its internal rules, developing contrasting character arcs, and exploring different directions for its final act.",
-    exploring: ['Original premise and world-building', 'Character psychology and emotional conflict', 'Narrative structure, reveals, and pacing', 'Alternative endings and thematic development'],
+    title: 'The Fifth Minute', label: 'Original Concept | Psychological Sci-Fi Drama', image: '/images/the-fifth-minute.jpg', hook: 'What if the person you keep meeting in your dreams exists somewhere in the real world?',
+    description: 'The Fifth Minute is an original psychological sci-fi concept exploring lucid dreaming, consciousness and the blurred boundaries between dreams and reality.\n\nWhat begins as a strange personal discovery gradually unfolds into a story about shared dream experiences, identity, escapism and the lives we choose to inhabit.',
+    processTitle: 'Concept Development', process: "The project began with a simple question about lucid dreaming and the strange relationship between sleep, awareness, and time. I developed it into a larger narrative exploring the possibility of shared dream experiences and the consequences of treating dreams as an alternative to reality.\n\nThe development process involves building the story's central premise, establishing its internal rules, developing contrasting character arcs, and exploring different directions for its final act.",
+    exploring: ['Original premise and world-building', 'Character psychology and contrasting character arcs', 'Narrative structure, reveals and pacing', 'Internal rules and possibilities of shared dreaming', 'Thematic exploration and alternative endings'],
   },
   vanity: {
-    title: 'The Vanity and Everything Else', label: 'Fiction Micro Drama Independent Concept for Nykaa', image: '/images/the-vanity.jpg', hook: 'Turns out, getting ready is the easy part.',
-    description: "The Vanity and Everything Else is an original contemporary Indian female-led dramedy about three women sharing an apartment, each navigating a different stage of life. One is preparing for her first big career break, another is trying to put a breakup behind her, and the third is secretly planning a future that doesn't include the other two.\n\nTheir bathroom mirror becomes an unlikely meeting point: where makeup is applied, outfits are debated, pep talks are exchanged, and occasionally, the truth slips out. Between rushed mornings, late-night conversations and the small rituals of getting ready, the three women begin to discover that growing up doesn't always mean having everything figured out.",
-    process: "The project began with the idea of using an everyday space, i.e. a shared bathroom mirror, as the setting for conversations women don't always have elsewhere. The development process involves building three distinct characters with their own relationships with beauty, confidence and identity, and using their getting-ready routines as a natural entry point into their stories. Each episode focuses on a relatable moment or conflict, allowing the characters' friendships to evolve through humour, vulnerability and honest conversations.\n\nNykaa’s brand integration here is designed to feel organic. Beauty and skincare products become part of the characters' everyday routines and personal rituals, rather than interruptions to the story.",
-    exploring: ['Character development and female friendship dynamics', 'Contemporary Indian urban settings and everyday experiences', 'Beauty, self-image and personal identity', 'Episodic storytelling and character-led narratives', 'Natural dialogue, humour and emotional honesty', 'Organic brand integration through everyday routines'],
+    title: 'The Vanity and Everything Else', label: 'Independent Brand Entertainment Concept | Nykaa', image: '/images/the-vanity.jpg', hook: 'Turns out, getting ready is the easy part.',
+    description: "An original contemporary Indian female-led dramedy about three women sharing an apartment, each navigating a different stage of life.\n\nTheir shared bathroom mirror becomes an unlikely meeting point — where makeup is applied, outfits are debated, pep talks are exchanged and occasionally, the truth slips out.\n\nThrough rushed mornings, late-night conversations and everyday rituals, their friendships evolve alongside their individual journeys.",
+    processTitle: 'Creative Development', process: "The project began with the idea of using an everyday space, i.e. a shared bathroom mirror, as the setting for conversations women don't always have elsewhere. The development process involves building three distinct characters with their own relationships with beauty, confidence and identity, and using their getting-ready routines as a natural entry point into their stories. Each episode focuses on a relatable moment or conflict, allowing the characters' friendships to evolve through humour, vulnerability and honest conversations.\n\nNykaa’s brand integration here is designed to feel organic. Beauty and skincare products become part of the characters' everyday routines and personal rituals, rather than interruptions to the story.",
+    exploring: ['Character development and female friendship dynamics', 'Contemporary Indian settings and relatable experiences', 'Beauty, self-image and personal identity', 'Episodic storytelling and character-led narratives', 'Natural dialogue, humour and emotional honesty', 'Organic brand integration through everyday routines'],
     href: 'https://docs.google.com/document/d/1COfke8DrteIxwos9tHpOyox2UGblB5uSQWhXSTejqGs/edit?usp=sharing',
   },
 }
 
-export const metrics = [['40+', 'Podcast Channels Created'], ['300+', 'Audio Shows Reviewed & Edited'], ['5,000+', 'AI-Curated Podcasts Reviewed'], ['50+', 'Newsletters Written & Deployed'], ['70+', 'Blogs and Guest Blogs Written'], ['10+', 'Feature Articles Published']]
+export const metrics = [['40+', 'Audio story channels created'], ['250+', 'Audio shows developed'], ['10,000+', 'Stories worked across'], ['50+', 'Newsletters written and deployed'], ['70+', 'Blogs and guest blogs written'], ['10+', 'Feature articles published']]
 export const contact = { phone: '+91 76210 66364', email: 'vaishnaviforwork@gmail.com', linkedin: 'https://www.linkedin.com/in/vaishnaviwrites/' }
