@@ -15,6 +15,7 @@
 }
 
 .toolkit{margin-top:52px;padding-top:22px;border-top:1px solid var(--line)}.toolkit>div{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}.toolkit p{margin:0;color:var(--soft-ink);font-size:12px;line-height:1.8}.toolkit b{display:block;margin-bottom:7px;color:var(--ink);font:700 10px/1.5 "Manrope",Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em}.contactBody>div>p{max-width:420px;color:var(--soft-ink);font-size:13px;line-height:1.8}.heroTop .label{text-transform:uppercase;letter-spacing:.12em}
+.toolkit ul,.skoobTags{margin:0;padding:0;list-style:none;color:var(--soft-ink);line-height:1.75}.toolkit li,.skoobTags li{position:relative;padding-left:15px}.toolkit li::before,.skoobTags li::before{content:"-";position:absolute;left:0;color:var(--accent)}.skoobTags{display:grid;gap:1px;font-size:inherit;}
 
 .site * { box-sizing: border-box; }
 .site a { color: inherit; text-decoration: none; }

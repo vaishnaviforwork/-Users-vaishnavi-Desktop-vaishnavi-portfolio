@@ -76,7 +76,7 @@ function SkoobShelf({ title, groups, columns }: { title: string; groups: SkoobGr
                 <details className={styles.skoobItem} key={item.title}>
                   <summary><strong>{item.title}</strong><span aria-hidden="true">+</span></summary>
                   <div className={styles.skoobItemBody}>
-                    <span className={styles.skoobTags}>{item.tags.join(' · ')}</span>
+                    <ul className={styles.skoobTags}>{item.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul>
                     <span className={styles.skoobDescription}>{item.description}</span>
                     <a className={styles.skoobListen} href={item.href} target="_blank" rel="noreferrer">Listen ↗</a>
                   </div>
@@ -184,7 +184,7 @@ export default function RedesignPreview() {
         <section className={styles.numbers}>
           <SectionHeading number="04" title="By the numbers" id="numbers-heading" />
           <div className={styles.metricGrid}>{metrics.map(([number, label]) => <div className={styles.metric} key={label}><strong>{number}</strong><span>{label}</span></div>)}</div>
-          <div className={styles.toolkit}><Label>Tools I have experience with</Label><div><p><b>Research & AI</b>ChatGPT · Claude · Perplexity · Google · Reddit · Dovetail · Miro · Notion</p><p><b>Writing & Documentation</b>G-Suite · Notion · ElevenLabs · Descript · WriterDuet · Celtx · Higgsfield</p><p><b>Content Planning & Project Management</b>Notion · Asana · Slack</p></div></div>
+          <div className={styles.toolkit}><Label>Tools I have experience with</Label><div><section><b>Research & AI</b><ul>{['ChatGPT', 'Claude', 'Perplexity', 'Google', 'Reddit', 'Dovetail', 'Miro', 'Notion'].map((tool) => <li key={tool}>{tool}</li>)}</ul></section><section><b>Writing & Documentation</b><ul>{['G-Suite', 'Notion', 'ElevenLabs', 'Descript', 'WriterDuet', 'Celtx', 'Higgsfield'].map((tool) => <li key={tool}>{tool}</li>)}</ul></section><section><b>Content Planning & Project Management</b><ul>{['Notion', 'Asana', 'Slack'].map((tool) => <li key={tool}>{tool}</li>)}</ul></section></div></div>
         </section>
 
         <section className={styles.contact} id="contact">
