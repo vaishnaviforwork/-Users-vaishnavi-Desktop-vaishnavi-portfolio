@@ -572,7 +572,5 @@
   .principles p { font-size: 12px; }
 }
 
-/* Match every unordered detail list to the site's hyphen bullet style. */
+/* Detail list items include their hyphen in the text for consistent rendering. */
 .site .development { list-style: none; padding-left: 0; }
-.site .development li { position: relative; padding-left: 15px; }
-.site .development li::before { content: "-"; position: absolute; left: 0; color: var(--accent); }

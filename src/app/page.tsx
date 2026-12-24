@@ -47,7 +47,7 @@ function PodcastProject({ project }: { project: (typeof projects)[number] }) {
         <details className={styles.disclosure}>
           <summary>Script development <span>+</span></summary>
           {project.developmentIntro && <p className={styles.developmentIntro}>{project.developmentIntro}</p>}
-          <ul className={styles.development}>{project.development.map((item) => <li key={item}>{item}</li>)}</ul>
+          <ul className={styles.development}>{project.development.map((item) => <li key={item}>- {item}</li>)}</ul>
         </details>
       </div>
     </article>
@@ -161,7 +161,7 @@ export default function RedesignPreview() {
               <h3 id="skoob-ecosystem-title">{brandStrategy.skoobTitle}</h3>
               <p>{brandStrategy.skoobIntro}</p>
               <h4>My involvement included:</h4>
-              <ul className={styles.development}>{brandStrategy.involvement.map((item) => <li key={item}>{item}</li>)}</ul>
+              <ul className={styles.development}>{brandStrategy.involvement.map((item) => <li key={item}>- {item}</li>)}</ul>
             </section>
             <section className={styles.otherBrand} aria-labelledby="other-brand-title">
               <div className={styles.otherBrandHeading}><h3 id="other-brand-title">Other Brand Projects</h3></div>
@@ -177,7 +177,7 @@ export default function RedesignPreview() {
           <div className={styles.labLead}><h2>Concept<br /><i>Lab.</i></h2></div>
           <div className={styles.labIntro}><p>Not every idea starts with a brief.</p><p>Some begin with a question, an observation or a random thought that refuses to leave.</p><p>This is where I experiment with original concepts, narrative possibilities, characters and worlds - exploring ideas that could become something bigger.</p></div>
           <div className={styles.conceptList}>{[concepts.fifth, concepts.vanity].map((concept, i) => <article className={styles.concept} key={concept.title}>
-            <div className={styles.conceptNumber}>0{i + 1}</div><div className={styles.conceptBody}><Label>{concept.label}</Label><h3>{concept.title}</h3><p className={styles.hook}>{concept.hook}</p><p>{concept.description}</p><details className={styles.disclosure}><summary>My creative process <span>+</span></summary>{concept.process.split('\n\n').map((paragraph) => <p key={paragraph}>{paragraph}</p>)}<h4 className={styles.conceptProcessTitle}>{concept.processTitle}</h4><ul className={styles.development}>{concept.exploring.map((item) => <li key={item}>{item}</li>)}</ul></details>{'href' in concept && typeof concept.href === 'string' && <a href={concept.href} target="_blank" rel="noreferrer" className={styles.textLink}>View the first two episodes ↗</a>}</div><Artwork src={concept.image} alt={`${concept.title} concept artwork`} className={styles.conceptImage} />
+            <div className={styles.conceptNumber}>0{i + 1}</div><div className={styles.conceptBody}><Label>{concept.label}</Label><h3>{concept.title}</h3><p className={styles.hook}>{concept.hook}</p><p>{concept.description}</p><details className={styles.disclosure}><summary>My creative process <span>+</span></summary>{concept.process.split('\n\n').map((paragraph) => <p key={paragraph}>{paragraph}</p>)}<h4 className={styles.conceptProcessTitle}>{concept.processTitle}</h4><ul className={styles.development}>{concept.exploring.map((item) => <li key={item}>- {item}</li>)}</ul></details>{'href' in concept && typeof concept.href === 'string' && <a href={concept.href} target="_blank" rel="noreferrer" className={styles.textLink}>View the first two episodes ↗</a>}</div><Artwork src={concept.image} alt={`${concept.title} concept artwork`} className={styles.conceptImage} />
           </article>)}</div>
         </section>
 
