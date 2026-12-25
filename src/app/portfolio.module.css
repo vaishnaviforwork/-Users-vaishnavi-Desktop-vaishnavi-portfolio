@@ -451,7 +451,7 @@
   .brandRow .outbound { font-size: 7px; }
   .concept { display: flex; flex-direction: column; gap: 12px; padding: 20px 0; }
   .conceptNumber { order: 0; }
-  .conceptImage { position: static; display: block; order: 1; flex: 0 0 auto; width: 100%; aspect-ratio: 1.8; margin: 0; }
+  .conceptImage { position: relative; display: block; order: 1; flex: 0 0 auto; width: 100%; aspect-ratio: 1.8; margin: 0; }
   .conceptBody { order: 2; min-width: 0; }
   .conceptBody h3 { font-size: 27px; }
   .conceptBody > p:not(.label) { font-size: 10px; }
