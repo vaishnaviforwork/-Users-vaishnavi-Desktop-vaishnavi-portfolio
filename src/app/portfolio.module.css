@@ -449,10 +449,10 @@
   .brandRow h3 { font-size: 19px; }
   .brandRow p { font-size: 9px; }
   .brandRow .outbound { font-size: 7px; }
-  .concept { grid-template-columns: 22px minmax(0, 1fr); gap: 12px; padding: 20px 0; }
-  .conceptImage { position: relative; display: block; grid-column: 2; grid-row: 1; aspect-ratio: 1.8; margin-bottom: 4px; }
-  .conceptNumber { grid-column: 1; grid-row: 1; }
-  .conceptBody { grid-column: 2; grid-row: 2; min-width: 0; }
+  .concept { display: flex; flex-direction: column; gap: 12px; padding: 20px 0; }
+  .conceptNumber { order: 0; }
+  .conceptImage { position: static; display: block; order: 1; flex: 0 0 auto; width: 100%; aspect-ratio: 1.8; margin: 0; }
+  .conceptBody { order: 2; min-width: 0; }
   .conceptBody h3 { font-size: 27px; }
   .conceptBody > p:not(.label) { font-size: 10px; }
   .principles li { grid-template-columns: 24px 1fr 15px; gap: 9px; padding: 12px 3px; }
