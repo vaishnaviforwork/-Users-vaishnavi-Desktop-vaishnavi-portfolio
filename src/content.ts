@@ -152,5 +152,5 @@ export const concepts = {
   },
 }
 
-export const metrics = [['40+', 'Audio story channels created'], ['250+', 'Audio shows developed'], ['10,000+', 'Stories worked across'], ['50+', 'Newsletters written and deployed'], ['70+', 'Blogs and guest blogs written'], ['10+', 'Feature articles published']]
+export const metrics = [['40+', 'Audio story channels created'], ['250+', 'Audio shows developed'], ['10,000+', 'Stories worked'], ['50+', 'Newsletters written and deployed'], ['70+', 'Blogs and guest blogs written'], ['10+', 'Feature articles published']]
 export const contact = { phone: '+91 76210 66364', email: 'vaishnaviforwork@gmail.com', linkedin: 'https://www.linkedin.com/in/vaishnaviwrites/' }
